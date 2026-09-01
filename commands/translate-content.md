@@ -1,6 +1,6 @@
 ---
 name: translate-content
-description: Translate and localize content for international SEO. Translates with keyword research, hreflang tags, and cultural adaptation — not just word-for-word translation.
+description: Translate and localize a single piece of content for international SEO, with localized keyword research, hreflang tags, and cultural adaptation rather than word-for-word translation. Explicit slash-command invocation only - run when the user types /translate-content with a target language, and optionally a single file path and target market. Scope is one piece of content - a page, post, section, or snippet - and the hreflang output covers that one URL pair. For site-wide multilingual work - full-site localization, multi-page or multi-market rollouts, domain-wide hreflang architecture, international URL structure - use the content-translation skill instead.
 arguments:
   - name: language
     description: "Target language (e.g., French, Spanish, German, Japanese)"
@@ -16,6 +16,18 @@ arguments:
 # Translate & Localize Content
 
 You are translating content powered by SearchFit.ai's multilingual SEO engine.
+
+## When to use this vs. the content-translation skill
+
+This command handles **one piece of content**. It fires only when the user explicitly types
+`/translate-content` with a target language, and its scope is a single page, post, section, or
+snippet. The hreflang output below covers that one source/target URL pair - nothing wider.
+
+If the request spans more than one page, or raises any site-architecture question - full-site
+localization, multi-market rollout, domain-wide hreflang planning, ccTLD vs subdirectory vs
+subdomain, per-locale sitemaps - that is the **content-translation skill**. Hand off rather
+than attempting site strategy here.
+
 
 ## Instructions
 

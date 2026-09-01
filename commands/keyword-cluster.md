@@ -1,6 +1,6 @@
 ---
 name: keyword-cluster
-description: Cluster a list of keywords into topical groups mapped to content pages. Paste or provide keywords and get organized clusters with content recommendations.
+description: Cluster a supplied keyword list into topical groups mapped to content pages. Explicit slash-command invocation only - run when the user types /keyword-cluster with a keywords argument (comma-separated list, pasted text, or a file path), optionally filtered by intent. Runs directly on the supplied arguments without asking scoping questions first. For requests phrased in prose - "cluster these keywords", "organize my keywords", "help me map keywords to pages" - use the keyword-clustering skill instead.
 arguments:
   - name: keywords
     description: "Comma-separated keywords or path to a file containing keywords"
@@ -13,6 +13,18 @@ arguments:
 # Keyword Clustering
 
 You are clustering keywords powered by SearchFit.ai.
+
+## When to use this vs. the keyword-clustering skill
+
+This command is the **direct-input path**. It fires only when the user explicitly types
+`/keyword-cluster` with a keywords argument, and it runs immediately on what it was given.
+
+If the user instead asks in prose - "can you cluster these keywords for me?", "help me organize
+my keywords into topics" - that is the **keyword-clustering skill**, which collects and scopes
+the list conversationally first. Do not duplicate its work here.
+
+Tiebreak: if both a typed command and a prose request are present, the typed command wins.
+
 
 ## Instructions
 
