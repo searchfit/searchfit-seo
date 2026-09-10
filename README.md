@@ -96,9 +96,15 @@ We believe every website deserves great SEO. This toolkit gives you professional
 
 For automated, continuous SEO at scale — content generation, AI visibility tracking, backlink monitoring, and more — check out the full [SearchFit.ai](https://searchfit.ai) platform.
 
+## Contributing
+
+Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). For security reports, please follow [SECURITY.md](SECURITY.md) rather than opening a public issue.
+
+Release history is in [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
-MIT
+[MIT](LICENSE) © SearchFit.ai — free to use, modify, and build on, commercially or otherwise.
 
 ---
 

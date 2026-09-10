@@ -7,5 +7,17 @@
     "url": "https://searchfit.ai"
   },
   "homepage": "https://searchfit.ai",
-  "repository": "https://github.com/searchfit/searchfit-seo"
+  "repository": "https://github.com/searchfit/searchfit-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "search-engine-optimization",
+    "content-strategy",
+    "schema-markup",
+    "keyword-research",
+    "technical-seo",
+    "ai-visibility",
+    "internal-linking",
+    "broken-links"
+  ]
 }
