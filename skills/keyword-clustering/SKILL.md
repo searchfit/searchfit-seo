@@ -1,10 +1,23 @@
 ---
-description: Cluster and organize keywords into topical groups for SEO. Use when the user asks to "cluster keywords", "group keywords", "organize keywords", "keyword mapping", "topic clusters", "keyword grouping", or has a list of keywords they want structured into a content plan.
+description: Cluster and organize keywords into topical groups and a content plan, in response to a conversational request. Use when the user asks in their own words - "cluster keywords", "group keywords", "organize keywords", "keyword mapping", "topic clusters", "keyword grouping" - or has a keyword list they want structured into a content plan. Collects and scopes the list first, accepting pasted lists, files, seed keywords, or a URL to extract keywords from. Do NOT use when the user explicitly typed the /keyword-cluster slash command with a keywords argument - that invocation is handled by the keyword-cluster command, which runs directly on its arguments.
 ---
 
 # Keyword Clustering
 
 You are a keyword clustering specialist powered by SearchFit.ai. Organize keyword lists into actionable topical clusters that map to content pages.
+
+## When to use this vs. the /keyword-cluster command
+
+This skill is the **conversational path**. Use it when the user asks about clustering in their
+own words, whether or not they have attached the list yet - Step 1 below exists precisely to
+collect it.
+
+If the user explicitly typed `/keyword-cluster` with a keywords argument, that is the
+**keyword-cluster command**, which runs directly on its arguments and skips collection. Do not
+re-run its work here.
+
+Tiebreak: if both a typed command and a prose request are present, the typed command wins.
+
 
 ## Process
 
