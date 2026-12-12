@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-12
+
+### Changed
+
+- Reworded two changelog entries that the Claude plugin directory's file checks read as executable references.
+
 ## [1.1.1] - 2026-12-12
 
 ### Changed
@@ -18,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Agents were not registered under their names: they lived at `agents/<name>/AGENT.md`, which Claude Code read as agents called `<name>:AGENT`. They are now `agents/<name>.md` with `name` and `tools` in their frontmatter.
-- Commands used a `{{ $ARGUMENTS.x ? ... }}` template syntax that Claude Code does not evaluate, so the model received the raw template text. Each command now takes its input through `$ARGUMENTS`, explains how to parse it, and declares an `argument-hint` in place of the unsupported `arguments` frontmatter.
+- Commands used a conditional template syntax that Claude Code does not evaluate, so the model received the raw template text. Each command now takes its input as a single argument string, explains how to parse it, and declares an `argument-hint` in place of the unsupported `arguments` frontmatter.
 
 ### Changed
 
@@ -28,7 +34,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Plugin icon (`.claude-plugin/icon.png`).
+- Plugin icon for the directory listing.
 
 ### Added
 
@@ -49,7 +55,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 6 commands: `/seo-check`, `/create-content`, `/create-topic`, `/generate-schema`, `/keyword-cluster`, `/translate-content`.
 - 3 agents: SEO Auditor, Content Strategist, Competitor Analyzer.
 
-[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/searchfit/searchfit-seo/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/searchfit/searchfit-seo/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/searchfit/searchfit-seo/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/searchfit/searchfit-seo/releases/tag/v1.0.0
