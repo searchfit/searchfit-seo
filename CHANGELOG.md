@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-12
+
+### Changed
+
+- Renamed `LICENSE` to `LICENSE.md`. The Claude plugin directory accepts only Markdown, text, JSON, YAML and image files from most publishers, and refused 1.1.0 for the extensionless license file.
+
 ## [1.1.0] - 2026-12-12
 
 ### Fixed
@@ -43,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 6 commands: `/seo-check`, `/create-content`, `/create-topic`, `/generate-schema`, `/keyword-cluster`, `/translate-content`.
 - 3 agents: SEO Auditor, Content Strategist, Competitor Analyzer.
 
-[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/searchfit/searchfit-seo/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/searchfit/searchfit-seo/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/searchfit/searchfit-seo/releases/tag/v1.0.0

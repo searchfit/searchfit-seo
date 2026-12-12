@@ -106,7 +106,7 @@ Release history is in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-[MIT](LICENSE) © SearchFit.ai — free to use, modify, and build on, commercially or otherwise.
+[MIT](LICENSE.md) © SearchFit.ai — free to use, modify, and build on, commercially or otherwise.
 
 ---
 

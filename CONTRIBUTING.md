@@ -4,7 +4,7 @@ Thanks for helping improve the SearchFIT SEO Toolkit. It's free and MIT-licensed
 
 ## Licensing of contributions
 
-By submitting a pull request, you agree that your contribution is licensed under the [MIT License](LICENSE), the same terms that cover the rest of this repository. We don't require a CLA.
+By submitting a pull request, you agree that your contribution is licensed under the [MIT License](LICENSE.md), the same terms that cover the rest of this repository. We don't require a CLA.
 
 ## Building on this plugin
 
