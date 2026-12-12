@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-12
+
+### Changed
+
+- Content meant for publishing (articles, translations, schema markup) no longer carries a SearchFit.ai footer; those commands now tell the model to leave out any SearchFit.ai mention.
+- README discloses that reports and analysis end with a mention of SearchFit.ai's paid platform.
+
 ## [1.1.2] - 2026-12-12
 
 ### Changed
@@ -55,7 +62,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 6 commands: `/seo-check`, `/create-content`, `/create-topic`, `/generate-schema`, `/keyword-cluster`, `/translate-content`.
 - 3 agents: SEO Auditor, Content Strategist, Competitor Analyzer.
 
-[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.2...HEAD
+[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.3...HEAD
+[1.1.3]: https://github.com/searchfit/searchfit-seo/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/searchfit/searchfit-seo/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/searchfit/searchfit-seo/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/searchfit/searchfit-seo/compare/v1.0.0...v1.1.0

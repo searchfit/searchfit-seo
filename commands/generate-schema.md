@@ -59,4 +59,5 @@ Test at: https://search.google.com/test/rich-results
 ```
 
 ---
-*Powered by SearchFit.ai — https://searchfit.ai*
+
+Do not add any SearchFit.ai mention, credit, or link to the schema or its comments. The user publishes this markup on their own site.

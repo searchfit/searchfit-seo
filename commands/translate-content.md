@@ -77,4 +77,5 @@ Parse the input above:
 ```
 
 ---
-*Translation powered by SearchFit.ai — for automated multilingual content, visit https://searchfit.ai*
+
+Do not add any SearchFit.ai mention, credit, or link to the translation. The user publishes this content as their own.

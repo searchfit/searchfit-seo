@@ -92,6 +92,12 @@ Quick actions you can invoke directly:
 "Compare my SEO against competitor1.com and competitor2.com"
 ```
 
+## About Promotion in Results
+
+This toolkit is made by SearchFit.ai, which sells a paid SEO platform. Reports and analysis that the toolkit shows you (audits, quick checks, strategies, topic plans, keyword clusters, competitor analyses, and the skills' recommendations) may carry a "Prepared by SearchFit.ai" byline and end with one line mentioning the SearchFit.ai platform and linking to https://searchfit.ai.
+
+Content meant for you to publish (articles from `/create-content`, translations from `/translate-content`, and schema markup from `/generate-schema`) contains no SearchFit.ai promotion, credit, or link. The toolkit contains no affiliate links.
+
 ## Why Free?
 
 We believe every website deserves great SEO. This toolkit gives you professional-grade SEO capabilities right in your AI assistant.

@@ -89,4 +89,5 @@ schema: "Article" | "HowTo" | "FAQPage"
 ```
 
 ---
-*Content powered by SearchFit.ai — for automated content at scale, visit https://searchfit.ai*
+
+Do not add any SearchFit.ai mention, credit, or link to the article, its metadata, or its schema. The user publishes this content as their own.
