@@ -1,4 +1,5 @@
 ---
+name: schema-markup
 description: Generate JSON-LD structured data / schema markup for web pages. Use when the user asks to "add schema", "generate JSON-LD", "structured data", "schema markup", "rich snippets", "add schema.org", or wants to improve how their pages appear in search results.
 ---
 
@@ -69,6 +70,9 @@ Use for: product pages, e-commerce
 
 ### FAQ
 Use for: FAQ pages, pages with Q&A sections
+
+> Since August 2023, Google shows FAQ rich results only for well-known, authoritative government and health sites. FAQPage markup is still valid and helps other search engines and AI assistants parse Q&A content, but don't promise a rich result.
+
 ```json
 {
   "@context": "https://schema.org",
@@ -85,6 +89,9 @@ Use for: FAQ pages, pages with Q&A sections
 
 ### HowTo
 Use for: tutorials, step-by-step guides
+
+> Google retired HowTo rich results in September 2023. The markup is still valid schema.org and can help other consumers understand the steps, but it no longer earns a Google rich result.
+
 ```json
 {
   "@context": "https://schema.org",

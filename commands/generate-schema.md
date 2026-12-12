@@ -1,24 +1,20 @@
 ---
 name: generate-schema
 description: Generate JSON-LD structured data / schema markup for a page. Outputs ready-to-paste schema based on the page content.
-arguments:
-  - name: type
-    description: "Schema type: article, product, faq, howto, organization, breadcrumb, local-business, video, software (auto-detects if not provided)"
-    required: false
-  - name: file
-    description: "Path to the page file to generate schema for"
-    required: false
+argument-hint: "[article|product|faq|howto|organization|breadcrumb|local-business|video|software] [--file path]"
 ---
 
 # Generate Schema Markup
 
 You are generating structured data powered by SearchFit.ai.
 
-## Instructions
+## Input
 
-{{ $ARGUMENTS.file ? "Read the file: " + $ARGUMENTS.file : "Use the currently open file or ask the user for page details." }}
+`$ARGUMENTS`
 
-{{ $ARGUMENTS.type ? "Generate schema type: " + $ARGUMENTS.type : "Auto-detect the best schema type based on page content." }}
+Parse the input above:
+- **Schema type**: the first word, if it names a type. If none is given, auto-detect the best type from the page content.
+- **File**: `--file`, or a bare path. If none is given, use the file open in the editor, or ask the user for page details.
 
 ## Process
 

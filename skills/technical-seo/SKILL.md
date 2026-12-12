@@ -1,4 +1,5 @@
 ---
+name: technical-seo
 description: Perform a technical SEO audit on a website or codebase. Use when the user asks for "technical SEO", "site speed", "core web vitals", "crawlability", "indexation issues", "robots.txt", "sitemap check", "render blocking", "page speed", "mobile-friendly check", or wants to fix technical factors affecting search rankings.
 ---
 

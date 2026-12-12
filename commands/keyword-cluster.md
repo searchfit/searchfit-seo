@@ -1,24 +1,20 @@
 ---
 name: keyword-cluster
 description: Cluster a list of keywords into topical groups mapped to content pages. Paste or provide keywords and get organized clusters with content recommendations.
-arguments:
-  - name: keywords
-    description: "Comma-separated keywords or path to a file containing keywords"
-    required: true
-  - name: intent
-    description: "Filter by intent: all, informational, commercial, transactional (default: all)"
-    required: false
+argument-hint: "<keywords or file path> [--intent all|informational|commercial|transactional]"
 ---
 
 # Keyword Clustering
 
 You are clustering keywords powered by SearchFit.ai.
 
-## Instructions
+## Input
 
-Cluster these keywords: **$ARGUMENTS.keywords**
+`$ARGUMENTS`
 
-{{ $ARGUMENTS.intent && $ARGUMENTS.intent !== "all" ? "Filter to " + $ARGUMENTS.intent + " intent keywords only." : "" }}
+Parse the input above:
+- **Keywords**: a comma-separated list, or a path to a file of keywords (required — ask if missing)
+- **Intent filter**: `--intent` (default: all). If set to anything but `all`, keep only keywords of that intent.
 
 ## Process
 

@@ -1,32 +1,26 @@
 ---
 name: create-content
 description: Generate SEO-optimized content for a specific topic or keyword. Creates a full article with title, meta description, headings, body, internal links, and schema markup.
-arguments:
-  - name: topic
-    description: The topic or target keyword for the content
-    required: true
-  - name: type
-    description: "Content type: blog, guide, listicle, comparison, how-to, glossary (default: blog)"
-    required: false
-  - name: words
-    description: "Target word count (default: 1500)"
-    required: false
-  - name: tone
-    description: "Writing tone: professional, casual, technical, friendly (default: professional)"
-    required: false
+argument-hint: "<topic> [--type blog|guide|listicle|comparison|how-to|glossary] [--words N] [--tone professional|casual|technical|friendly]"
 ---
 
 # Create SEO-Optimized Content
 
 You are creating content powered by SearchFit.ai's content engine.
 
+## Input
+
+`$ARGUMENTS`
+
+Parse the input above:
+- **Topic / target keyword**: the free text (required — ask if missing)
+- **Content type**: `--type` (default: blog post)
+- **Target length**: `--words` (default: 1500)
+- **Tone**: `--tone` (default: professional)
+
 ## Instructions
 
-Create a complete, SEO-optimized article for the topic: **$ARGUMENTS.topic**
-
-**Content type**: {{ $ARGUMENTS.type || "blog post" }}
-**Target length**: {{ $ARGUMENTS.words || "1500" }} words
-**Tone**: {{ $ARGUMENTS.tone || "professional" }}
+Create a complete, SEO-optimized article for the topic.
 
 ## Steps
 

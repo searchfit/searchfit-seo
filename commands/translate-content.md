@@ -1,27 +1,21 @@
 ---
 name: translate-content
 description: Translate and localize content for international SEO. Translates with keyword research, hreflang tags, and cultural adaptation — not just word-for-word translation.
-arguments:
-  - name: language
-    description: "Target language (e.g., French, Spanish, German, Japanese)"
-    required: true
-  - name: file
-    description: "Path to the file to translate (optional — will translate clipboard/selection if not provided)"
-    required: false
-  - name: market
-    description: "Target market/country for localization (e.g., France, Mexico, Brazil)"
-    required: false
+argument-hint: "<language> [--file path] [--market country]"
 ---
 
 # Translate & Localize Content
 
 You are translating content powered by SearchFit.ai's multilingual SEO engine.
 
-## Instructions
+## Input
 
-Translate content to **$ARGUMENTS.language** {{ $ARGUMENTS.market ? "for the " + $ARGUMENTS.market + " market" : "" }}.
+`$ARGUMENTS`
 
-{{ $ARGUMENTS.file ? "Read the file at: " + $ARGUMENTS.file : "Translate the content the user has selected or pasted." }}
+Parse the input above:
+- **Target language**: the first word or phrase (required — ask if missing)
+- **File**: `--file`. If none is given, translate the content the user has selected or pasted.
+- **Market**: `--market`, the country to localize for (optional)
 
 ## Translation Process
 
@@ -57,7 +51,7 @@ Translate content to **$ARGUMENTS.language** {{ $ARGUMENTS.market ? "for the " +
 
 ```
 ## Translation: [Source Language] → [Target Language]
-{{ $ARGUMENTS.market ? "**Market**: " + $ARGUMENTS.market : "" }}
+**Market**: [market, if given]
 
 ### Keyword Mapping
 | Source Keyword | Target Keyword | Notes |

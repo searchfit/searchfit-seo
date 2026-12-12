@@ -1,4 +1,5 @@
 ---
+name: seo-audit
 description: Run a comprehensive SEO audit on a website or codebase. Use when the user asks to "audit SEO", "check my site's SEO", "find SEO issues", "SEO health check", "technical SEO review", "site audit", or wants to identify SEO problems on their website.
 ---
 
@@ -44,7 +45,7 @@ For every page, check:
 
 ### 6. Structured Data
 - Check for JSON-LD schema markup
-- Verify schema types match content (Article, Product, Organization, FAQ, HowTo, BreadcrumbList)
+- Verify schema types match content (Article, Product, Organization, BreadcrumbList; FAQ and HowTo no longer earn Google rich results for most sites)
 - Validate required properties per schema type
 
 ### 7. Internal Linking

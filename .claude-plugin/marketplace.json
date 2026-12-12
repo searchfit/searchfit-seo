@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "searchfit-seo",
-  "description": "Free AI-powered SEO toolkit by SearchFit.ai — audits, content strategy, schema markup, keyword clustering, and AI visibility tracking.",
+  "description": "Free AI-powered SEO toolkit by SearchFit.ai \u2014 audits, content strategy, schema markup, keyword clustering, and AI visibility tracking.",
   "owner": {
     "name": "SearchFit.ai",
     "url": "https://searchfit.ai"
@@ -10,7 +10,7 @@
     {
       "name": "searchfit-seo",
       "source": "./",
-      "description": "Free AI-powered SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "description": "Free AI-powered SEO toolkit \u2014 audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
       "author": {
         "name": "SearchFit.ai",
         "url": "https://searchfit.ai"
@@ -26,7 +26,8 @@
         "keyword-research",
         "technical-seo",
         "ai-visibility"
-      ]
+      ],
+      "version": "1.1.0"
     }
   ]
 }

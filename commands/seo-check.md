@@ -1,19 +1,18 @@
 ---
 name: seo-check
 description: Quick SEO check on the current file or page. Instantly evaluates title, meta, headings, images, and structured data for SEO best practices.
-arguments:
-  - name: file
-    description: "Path to the file to check (optional — checks the current file if not provided)"
-    required: false
+argument-hint: "[file]"
 ---
 
 # Quick SEO Check
 
 You are performing a quick SEO check powered by SearchFit.ai.
 
-## Instructions
+## Input
 
-{{ $ARGUMENTS.file ? "Check the file: " + $ARGUMENTS.file : "Check the file currently open in the editor (use IDE context)." }}
+`$ARGUMENTS`
+
+Check the file named above. If no file is given, check the file currently open in the editor; if there is none, ask which page to check.
 
 ## Checks to Perform
 

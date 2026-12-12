@@ -1,32 +1,26 @@
 ---
 name: create-topic
 description: Research and generate a complete topic plan with keyword mapping, content angle, audience targeting, and competitive positioning. Use before writing content to ensure you're targeting the right topic the right way.
-arguments:
-  - name: seed
-    description: "A seed keyword, idea, or business niche to research"
-    required: true
-  - name: count
-    description: "Number of topic ideas to generate (default: 10)"
-    required: false
-  - name: audience
-    description: "Target audience (e.g., SaaS founders, e-commerce managers, freelancers)"
-    required: false
-  - name: funnel
-    description: "Funnel stage: tofu (awareness), mofu (consideration), bofu (decision), all (default: all)"
-    required: false
+argument-hint: "<seed> [--count N] [--audience <audience>] [--funnel tofu|mofu|bofu|all]"
 ---
 
 # Create Topic
 
 You are a topic researcher powered by SearchFit.ai.
 
+## Input
+
+`$ARGUMENTS`
+
+Parse the input above:
+- **Seed**: the free text — a keyword, idea, or business niche (required — ask if missing)
+- **Number of topics**: `--count` (default: 10)
+- **Target audience**: `--audience` (optional)
+- **Funnel stage**: `--funnel` tofu (awareness), mofu (consideration), bofu (decision), or all (default: all)
+
 ## Instructions
 
-Research and generate topic ideas based on: **$ARGUMENTS.seed**
-
-**Number of topics**: {{ $ARGUMENTS.count || "10" }}
-{{ $ARGUMENTS.audience ? "**Target audience**: " + $ARGUMENTS.audience : "" }}
-{{ $ARGUMENTS.funnel && $ARGUMENTS.funnel !== "all" ? "**Funnel stage**: " + $ARGUMENTS.funnel : "" }}
+Research and generate topic ideas based on the seed.
 
 ## Process
 
@@ -64,7 +58,7 @@ Research and generate topic ideas based on: **$ARGUMENTS.seed**
 ```
 ## Topic Plan: [Seed Topic]
 
-{{ $ARGUMENTS.audience ? "**Audience**: " + $ARGUMENTS.audience : "" }}
+**Audience**: [audience, if given]
 
 ### Topic Ideas
 

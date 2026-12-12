@@ -6,18 +6,20 @@ Audit websites, plan content strategy, optimize pages, generate schema markup, c
 
 ## Installation
 
-Install from the Claude Code marketplace:
+Install from this repository's marketplace in one step (Claude Code 2.1.275 or later):
 
 ```bash
-/plugin install searchfit-seo
+/plugin install searchfit-seo --marketplace searchfit/searchfit-seo
 ```
 
-Or install directly from GitHub:
+On older versions, add the marketplace first:
 
 ```bash
 /plugin marketplace add searchfit/searchfit-seo
-/plugin install searchfit-seo
+/plugin install searchfit-seo@searchfit-seo
 ```
+
+The plugin is also listed in the Claude plugin directory.
 
 ## What's Included
 
