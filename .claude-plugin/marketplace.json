@@ -10,7 +10,7 @@
     {
       "name": "searchfit-seo",
       "source": "./",
-      "description": "Free AI-powered SEO toolkit \u2014 audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "description": "SEO and AI-visibility toolkit: audit sites, plan content, optimize pages, generate schema markup, and cluster keywords. Works with any website or codebase.",
       "author": {
         "name": "SearchFit.ai",
         "url": "https://searchfit.ai"
@@ -27,7 +27,7 @@
         "technical-seo",
         "ai-visibility"
       ],
-      "version": "1.1.3"
+      "version": "1.1.4"
     }
   ]
 }

@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-12
+
+### Added
+
+- Directory listing details in `plugin.json`: display name, documentation, support, privacy policy, and terms of service links.
+
+### Changed
+
+- Shorter plugin description for the directory listing.
+
 ## [1.1.3] - 2026-12-12
 
 ### Changed
@@ -62,7 +72,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 6 commands: `/seo-check`, `/create-content`, `/create-topic`, `/generate-schema`, `/keyword-cluster`, `/translate-content`.
 - 3 agents: SEO Auditor, Content Strategist, Competitor Analyzer.
 
-[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/searchfit/searchfit-seo/compare/v1.1.4...HEAD
+[1.1.4]: https://github.com/searchfit/searchfit-seo/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/searchfit/searchfit-seo/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/searchfit/searchfit-seo/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/searchfit/searchfit-seo/compare/v1.1.0...v1.1.1
